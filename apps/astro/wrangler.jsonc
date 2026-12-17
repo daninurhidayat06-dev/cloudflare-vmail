@@ -16,7 +16,7 @@
 	},
 	// Configure BATCH_ADMIN_TOKEN, JWT_SECRET, and TURNSTILE_SECRET with Wrangler Secrets.
 	"vars": {
-		"AVAILABLE_DOMAINS": "fucku.cfd",
+		"AVAILABLE_DOMAINS": "zxylne.my.id",
 		"COOKIE_EXPIRES_IN_SECONDS": 86400,
 		"DEV_MODE": "false",
 		"MOCK_EMAIL_COUNT": "5",
@@ -40,15 +40,15 @@
 	],
 	"routes": [
 		{
-			"pattern": "fucku.cfd",
-			"zone_name": "fucku.cfd",
+			"pattern": "zxylne.my.id",
+			"zone_name": "zxylne.my.id",
 			"custom_domain": true,
 			"enabled": true,
 			"previews_enabled": false
 		},
 		{
-			"pattern": "www.fucku.cfd",
-			"zone_name": "fucku.cfd",
+			"pattern": "www.zxylne.my.id",
+			"zone_name": "zxylne.my.id",
 			"custom_domain": true,
 			"enabled": true,
 			"previews_enabled": false
