@@ -21,8 +21,8 @@
 		"DEV_MODE": "false",
 		"MOCK_EMAIL_COUNT": "5",
 		"SITE_DESCRIPTION": "A privacy-focused virtual temporary email service",
-		"SITE_NAME": "MiraHikari Mail",
-		"TURNSTILE_SITE_KEY": "0x4AAAAAAEEl_pI2rI9rs7qf",
+		"SITE_NAME": "Zxylne Mail",
+		"TURNSTILE_SITE_KEY": "0x4AAAAAAG0BVY1XVYCtijiZ",
 		"USE_MOCK_DATA": "false"
 	},
 	"kv_namespaces": [
