@@ -1,6 +1,6 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "vmail-app",
+	"name": "cloudflare-vmail",
 	"main": "@astrojs/cloudflare/entrypoints/server",
 	"compatibility_date": "2026-08-02",
 	"compatibility_flags": [
@@ -25,13 +25,19 @@
 		"TURNSTILE_SITE_KEY": "0x4AAAAAAEEl_pI2rI9rs7qf",
 		"USE_MOCK_DATA": "false"
 	},
+	"kv_namespaces": [
+		{
+			"binding": "SESSION",
+			"id": "276fa5d15f5d4093b0af79e3a7fe7b23"
+		}
+	],
 	"d1_databases": [
-   {
-    "binding": "DB",
-    "database_name": "vmail",
-    "database_id": "036a4953-d010-4f7c-8d98-a303fc321bb6"
-   }
- ],
+		{
+			"binding": "DB",
+			"database_name": "vmail",
+			"database_id": "036a4953-d010-4f7c-8d98-a303fc321bb6"
+		}
+	],
 	"routes": [
 		{
 			"pattern": "fucku.cfd",
