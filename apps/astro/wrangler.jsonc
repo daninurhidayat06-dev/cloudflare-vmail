@@ -41,14 +41,7 @@
 	],
 	"routes": [
 		{
-			"pattern": "zxylne.my.id",
-			"zone_name": "zxylne.my.id",
-			"custom_domain": true,
-			"enabled": true,
-			"previews_enabled": false
-		},
-		{
-			"pattern": "www.zxylne.my.id",
+			"pattern": "mail.zxylne.my.id",
 			"zone_name": "zxylne.my.id",
 			"custom_domain": true,
 			"enabled": true,
