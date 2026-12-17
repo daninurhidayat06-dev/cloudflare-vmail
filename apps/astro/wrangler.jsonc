@@ -26,13 +26,12 @@
 		"USE_MOCK_DATA": "false"
 	},
 	"d1_databases": [
-  {
+   {
     "binding": "DB",
     "database_name": "vmail",
     "database_id": "036a4953-d010-4f7c-8d98-a303fc321bb6"
-  }
-]
-
+   }
+ ],
 	"routes": [
 		{
 			"pattern": "fucku.cfd",
