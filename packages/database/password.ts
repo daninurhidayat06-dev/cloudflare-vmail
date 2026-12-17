@@ -6,7 +6,7 @@ const MAX_ACCEPTED_PBKDF2_ITERATIONS = 2_000_000
 
 // OWASP's current PBKDF2-HMAC-SHA256 work factor. The iteration count is stored
 // with each hash so it can be raised without invalidating existing passwords.
-export const PBKDF2_ITERATIONS = 600_000
+export const PBKDF2_ITERATIONS = 100_000
 
 // Used for unknown or expired mailbox logins so those paths perform the same
 // expensive password work as a real mailbox verification.
