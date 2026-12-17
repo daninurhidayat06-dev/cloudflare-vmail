@@ -26,13 +26,13 @@
 		"USE_MOCK_DATA": "false"
 	},
 	"d1_databases": [
-		{
-			"binding": "DB",
-			"database_name": "prod-emails_forward",
-			"database_id": "fe17b2fd-b691-4ca3-b913-c070e2845fba",
-			"migrations_dir": "../../packages/database/drizzle"
-		}
-	],
+  {
+    "binding": "DB",
+    "database_name": "vmail",
+    "database_id": "036a4953-d010-4f7c-8d98-a303fc321bb6"
+  }
+]
+
 	"routes": [
 		{
 			"pattern": "fucku.cfd",
