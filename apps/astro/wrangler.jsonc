@@ -35,7 +35,8 @@
 		{
 			"binding": "DB",
 			"database_name": "vmail",
-			"database_id": "036a4953-d010-4f7c-8d98-a303fc321bb6"
+			"database_id": "036a4953-d010-4f7c-8d98-a303fc321bb6",
+			"migrations_dir": "../../packages/database/drizzle"
 		}
 	],
 	"routes": [
