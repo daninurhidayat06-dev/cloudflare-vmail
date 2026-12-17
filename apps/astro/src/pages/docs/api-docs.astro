@@ -9,12 +9,17 @@
   </head>
   <body>
     <div id="app"></div>
-    <script src="https://cdn.jsdelivr.net/npm/@scalar/api-reference"></script>
+    <script is:inline src="https://cdn.jsdelivr.net/npm/@scalar/api-reference"></script>
     <script is:inline>
-      Scalar.createApiReference('#app', {
-        url: '/openapi.json',
-        theme: 'default',
-      })
+      if (window.Scalar) {
+        Scalar.createApiReference('#app', {
+          url: '/openapi.json',
+          theme: 'default',
+        })
+      } else {
+        document.getElementById('app').innerHTML =
+          '<p style="font-family:system-ui;padding:2rem">Gagal memuat Scalar. Buka <a href="/openapi.json">/openapi.json</a> langsung.</p>'
+      }
     </script>
   </body>
 </html>
